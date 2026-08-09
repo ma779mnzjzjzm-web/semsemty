@@ -1,0 +1,695 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>23.08.2024 | Our Story</title>
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         LOGIN
+    ========================== -->
+
+    <div class="login-box">
+
+        <h1>❤️ Semsemty ❤️</h1>
+
+        <p>
+            الحكاية دي ليها باب واحد
+        </p>
+
+        <p>
+            لو عارفة الباسورد افتحيه
+        </p>
+
+        <input
+            type="password"
+            id="password"
+            placeholder="اكتبي الباسورد"
+        >
+
+        <button onclick="checkPassword()">
+            دخول ❤️
+        </button>
+
+        <p id="error"></p>
+
+    </div>
+
+
+    <!-- =========================
+         LOADER
+    ========================== -->
+
+    <div class="loader"></div>
+
+    <div id="loadingText">
+        0%
+    </div>
+
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+
+    <main id="mainContent">
+
+        <h1>
+            Semsemty ❤️
+        </h1>
+
+        <h2>
+            Our Story
+        </h2>
+
+        <p>
+            كل حكاية ليها بداية
+            <br>
+            وحكايتنا بدأت في
+            <br>
+            <strong>23 / 08 / 2024</strong>
+        </p>
+
+
+        <!-- =========================
+             COUNTER
+        ========================== -->
+
+        <h2>
+            بقالنا قد ايه من اليوم ده ❤️
+        </h2>
+
+        <div class="counter">
+
+            <div class="box">
+                <h3 id="days">0</h3>
+                <span>يوم</span>
+            </div>
+
+            <div class="box">
+                <h3 id="hours">0</h3>
+                <span>ساعة</span>
+            </div>
+
+            <div class="box">
+                <h3 id="minutes">0</h3>
+                <span>دقيقة</span>
+            </div>
+
+            <div class="box">
+                <h3 id="seconds">0</h3>
+                <span>ثانية</span>
+            </div>
+
+        </div>
+
+        <p class="quote">
+            وكل ثانية عدت من اليوم ده
+            ليها ذكرى عندي
+        </p>
+
+
+        <!-- =========================
+             STORY
+        ========================== -->
+
+        <h1>
+            حكايتنا ❤️
+        </h1>
+
+
+        <!-- التاريخ -->
+
+        <div class="card">
+
+            <div class="icon">
+                ❤️
+            </div>
+
+            <h2>
+                23 / 08 / 2024
+            </h2>
+
+            <p>
+                أول مرة شوفتك بعد غياب
+                <br>
+                اليوم اللي مكنتش أعرف وقتها
+                إنه هيبقى بداية لكل حاجة حلوة جاية
+            </p>
+
+        </div>
+
+
+        <div class="line"></div>
+
+
+        <!-- أول خروجة -->
+
+        <div class="card">
+
+            <div class="icon">
+                🛒
+            </div>
+
+            <h2>
+                أول خروجة
+            </h2>
+
+            <p>
+                كارفور فرع بنها
+                <br>
+                أول خروجة لينا
+                وذكرى من الذكريات اللي مستحيل أنساها
+            </p>
+
+        </div>
+
+
+        <div class="line"></div>
+
+
+        <!-- =========================
+             GALLERY
+        ========================== -->
+
+        <div class="card">
+
+            <div class="icon">
+                📸
+            </div>
+
+            <h2>
+                أجمل الذكريات
+            </h2>
+
+            <p>
+                كل صورة هنا بتحكي حكاية
+                وكل لحظة ليها مكان خاص عندي
+            </p>
+
+
+            <div class="gallery">
+
+
+                <div class="photo5">
+
+                    <img
+                        src="photo5.jpeg.jpeg"
+                        alt="ذكرى"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        الأمان
+                    </p>
+
+                </div>
+
+
+                <div class="photo-card">
+
+                    <img
+                        src="photo2.jpeg.jpeg"
+                        alt="ذكرى"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        عيونك ديما بتبقى أحلى حاجة شوفتها
+                    </p>
+
+                </div>
+
+
+                <div class="photo-card">
+
+                    <img
+                        src="photo6.jpeg.jpeg"
+                        alt="ذكرى"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        كل لحظة معاكي بتبقى أحلى لحظة في حياتي
+                    </p>
+
+                </div>
+
+
+                <div class="photo-card">
+
+                    <img
+                        src="photo6.jpeg.jpeg"
+                        alt="ذكرى"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        ضحكة منك وأنا جنبك ببقى أسعد واحد في الدنيا
+                    </p>
+
+                </div>
+
+
+                <div class="-card">
+
+                    <img
+                        src="photo7.jpeg.jpeg"
+                        alt="ذكرى"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        فرق الطول اللي في قلبي
+                    </p>
+
+                </div>
+
+
+                <div class="photo-card">
+
+                    <img
+                        src="photo1.jpeg.jpeg"
+                        alt="ذكرى"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        أول صورة لينا برغم إن شكلي زبالة
+                        بس جمالك مغطي
+                    </p>
+
+                </div>
+
+
+                <div class="photo8">
+
+                    <img
+                        src="photo8.jpeg.jpeg"
+                        alt="ذكرى"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        بداية القصة وبداية عشق أحلى عيون
+                    </p>
+
+                </div>
+
+
+                <div class="photo-card">
+
+                    <img
+                        src="photo4.jpeg.jpeg"
+                        alt="ذكرى"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        أنا بحبك وبحب أبقى معاكي
+                    </p>
+
+                </div>
+
+
+                <div class="photo-card">
+
+                    <img
+                        src="photo10.jpeg.jpeg"
+                        alt="ذكرى"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        ❤️ لو عمري الجاي مش معاكي مش عايز أعيشه
+                    </p>
+
+                </div>
+
+
+                <div class="photo-card">
+
+                    <img
+                        src="photo10.jpeg"
+                        alt="ذكرى"
+                        loading="lazy"
+                    >
+
+                    <p>
+                        أنا اليوم ده كنت طاير من الفرحة
+                        وأنا راجع البيت من جمالك
+                        وجمال القعدة معاكي
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+        <div class="line"></div>
+
+
+        <!-- =========================
+             MESSAGE
+        ========================== -->
+
+        <div class="card">
+
+            <div class="icon">
+                💌
+            </div>
+
+            <h2>
+                رسالتي ليكي
+            </h2>
+
+            <div id="typing"></div>
+
+        </div>
+
+
+        <div class="line"></div>
+
+
+        <!-- =========================
+             THANK YOU
+        ========================== -->
+
+        <div class="card">
+
+            <div class="icon">
+                🙏
+            </div>
+
+            <h2>
+                شكرا
+            </h2>
+
+            <p>
+
+                شكرا على كل مرة وقفتي فيها جنبي
+
+                <br>
+
+                وشكرا على كل مرة شجعتيني فيها
+
+                <br>
+
+                وشكرا على كل كلمة كانت سبب إني أقوم وأكمل
+
+                <br><br>
+
+                يمكن انتي متحسيش قد ايه وجودك فرق معايا
+
+                <br>
+
+                لكن الحقيقة إنك غيرتيني للأحسن
+
+                <br><br>
+
+                وفاكر كل حاجة حلوة عملتيها عشاني
+
+                <br>
+
+                وفاكر كل مرة فرحتيني فيها
+
+                <br>
+
+                وفاكر كل اهتمام وكل ضحكة وكل كلمة
+
+                <br><br>
+
+                ولو فضلت أشكرك العمر كله
+                مش هيوفي جزء بسيط من اللي عملتيه معايا
+
+                <br><br>
+
+                بحبك جدا ❤️
+
+            </p>
+
+        </div>
+
+
+        <div class="line"></div>
+
+
+        <!-- =========================
+             MOTIVATION
+        ========================== -->
+
+        <div class="card">
+
+            <div class="icon">
+                🌟
+            </div>
+
+            <h2>
+                رسالة ليكي قبل تالتة ثانوي
+            </h2>
+
+            <p>
+
+                عارف إنك داخلة على سنة مهمة جدا
+
+                <br>
+
+                ويمكن تكون أصعب سنة
+
+                <br><br>
+
+                لكن أنا واثق فيكي جدا
+
+                <br>
+
+                وواثق إنك هتقدري تعملي اللي نفسك فيه
+
+                <br>
+
+                وهتوصلي للمكان اللي بتحلمي بيه
+
+                <br><br>
+
+                اوعي في يوم تشكي في نفسك
+
+                <br>
+
+                لأن أنا مؤمن بيكي
+
+                <br>
+
+                وبقدراتك
+
+                <br>
+
+                وبتعبك
+
+                <br>
+
+                وباجتهادك
+
+                <br><br>
+
+                وهستنى اليوم اللي تفرحيني فيه بنجاحك
+
+                <br>
+
+                وساعتها هفرح بيه كأنه نجاحي أنا
+
+                <br><br>
+
+                لأن فرحتك بقت جزء مهم جدا من حياتي
+
+                <br><br>
+
+                ربنا يوفقك
+
+                <br>
+
+                ويحققلك كل حلم نفسك توصليله
+
+                <br><br>
+
+                وأنا هفضل مؤمن بيكي
+                لحد ما أشوفك حققتيه ❤️
+
+            </p>
+
+        </div>
+
+
+        <div class="line"></div>
+
+
+        <!-- =========================
+             GIFT
+        ========================== -->
+
+        <div class="card gift-card">
+
+            <div class="icon">
+                🎁
+            </div>
+
+            <h2>
+                مفاجأة ليكي
+            </h2>
+
+            <p>
+                اضغطي على الهدية ❤️
+            </p>
+
+
+            <div id="giftBox">
+                🎁
+            </div>
+
+
+            <div id="giftMessage">
+
+                <h3>
+                    شكرا لأنك غيرتي حياتي للأحسن ❤️
+                </h3>
+
+                <p>
+                    وجودك كان سبب إني أبقى شخص أحسن
+                    <br>
+                    وشكرا على كل لحظة جميلة عشتها معاكي
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="line"></div>
+
+
+        <!-- =========================
+             ENDING
+        ========================== -->
+
+        <section id="ending">
+
+            <h1>
+                Forever
+            </h1>
+
+            <h2>
+                Mahmoud ❤️ Semsemty
+            </h2>
+
+            <p>
+
+                Thank You
+
+                <br>
+
+                For Every Smile
+
+                <br>
+
+                For Every Memory
+
+                <br>
+
+                For Every Moment
+
+                <br><br>
+
+                ❤️
+
+            </p>
+
+
+            <button id="lastBtn">
+                One Last Click ❤️
+            </button>
+
+
+            <div id="lastMessage">
+
+                <p>
+
+                    يمكن الموقع ده يخلص
+
+                    <br>
+
+                    لكن الذكريات اللي فيه عمرها ما هتخلص
+
+                    <br><br>
+
+                    وكل صورة
+
+                    <br>
+
+                    وكل كلمة
+
+                    <br>
+
+                    وكل لحظة
+
+                    <br><br>
+
+                    موجودة هنا
+
+                    <br>
+
+                    اتعملت علشان أقولك قد ايه وجودك فرق معايا
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             AUDIO
+        ========================== -->
+
+        <audio id="backgroundMusic" loop>
+
+            <source
+                src="song.mp3.mp3"
+                type="audio/mpeg"
+            >
+
+            المتصفح لا يدعم تشغيل الصوت.
+
+        </audio>
+
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+```
